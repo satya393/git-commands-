@@ -1,0 +1,51 @@
+git branch
+git checkout origin branch name
+git status
+git pull origin branch name
+git fetch --->use to fetch all the remote repositors
+
+git stash --include-untracked -----to remove all changes done from commit and un-tracked files as well
+
+
+git checkout -b new-branch-name  ---->checkout and create new branch
+
+git add .../       to add the file
+git reset .../     to remove added file 
+git commit -m "message"
+git push origin branch name
+
+
+
+git cherry pic
+----------------
+1. git fetch --all
+2. cherry-pick this commit https://bitbucket.org/zytr/trucare/commits/432520775395c16825697949e0617dfc65c69ada
+3. copy the last code of the commit link and copy in front of git cherry-pick (example:  git cherry-pick 432520775395c16825697949e0617dfc65c69ada)
+4. go and check the reflected code in the local
+
+
+ git new changes tranforing from one branch to other
+-----------------------------------------------------
+git status
+git stash
+git fetch
+git checkout -b mstr/satya/CP-397354-Personal-Queue
+git stash apply
+
+git commit
+----------
+git add .../       to add the file
+git reset .../     to remove added file 
+git commit -m "message"
+git push origin branch name
+
+----------------------------------------------------------------------------------------------------
+
+Duo app backup in mobile (...56@gmail.com) pass: 14p31a0412@#
+
+Greythr: https://infinite.greythr.com/
+This will never change
+empNo: 1037290
+A***12!@#
+
+
